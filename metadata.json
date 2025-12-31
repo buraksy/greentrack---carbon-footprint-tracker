@@ -1,0 +1,8 @@
+{
+  "name": "GreenTrack - Carbon Footprint Tracker",
+  "description": "A comprehensive sustainable habit tracker and carbon footprint monitoring application with AI-powered ecological insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
